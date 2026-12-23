@@ -1,0 +1,11 @@
+.atcw .atcw-note { max-width: 60em; }
+.atcw .atcw-points { max-width: 60em; }
+.atcw .atcw-points > li { margin-bottom: 1.2em; padding: 0.6em 0.9em; border-left: 4px solid #787c82; background: #fff; }
+.atcw .atcw-points > li.atcw-pass { border-left-color: #1a7f37; }
+.atcw .atcw-points > li.atcw-fail { border-left-color: #b32d2e; }
+.atcw .atcw-points > li.atcw-inconclusive { border-left-color: #996800; }
+.atcw .atcw-badge { display: inline-block; margin-left: 0.5em; padding: 0 0.6em; border: 1px solid currentColor; border-radius: 3px; font-size: 12px; font-weight: 600; }
+.atcw .atcw-badge.atcw-pass { color: #1a7f37; }
+.atcw .atcw-badge.atcw-fail { color: #b32d2e; }
+.atcw .atcw-badge.atcw-inconclusive { color: #996800; }
+.atcw .atcw-evidence { margin: 0.4em 0 0 1.2em; list-style: disc; color: #50575e; }
